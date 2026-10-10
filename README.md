@@ -10,7 +10,20 @@ Learn enough JavaScript to manipulate the DOM, handle events, animate elements a
 
 ---
 
-## Progress
+## Structure
+
+```
+JS-Studies/
+├── lesson-01 … lesson-04/   # main lessons
+├── console-exercices/       # a1–a8: language basics, output in the console
+└── practice/
+    ├── console/             # 01–06: logic practice using a "lanterns" dataset
+    └── DOM/                 # 01–04: DOM, events and fetch
+```
+
+---
+
+## Lessons
 
 | Lesson | Subject | Topics |
 |--------|---------|--------|
@@ -25,12 +38,54 @@ Lanterns rise from the bottom of the screen at random speeds. The screen is spli
 
 ---
 
+## Console exercises
+
+| Exercise | Topics |
+|----------|--------|
+| [a1](console-exercices/a1) | Variables and template literals |
+| [a2](console-exercices/a2) | Type conversion with `Number`, `toFixed`, `isNaN` |
+| [a3](console-exercices/a3) | `if` / `else if` / `else` |
+| [a4](console-exercices/a4) | `for` loops and the `%` operator |
+| [a5](console-exercices/a5) | Functions with parameters and `return` |
+| [a6](console-exercices/a6) | Arrays with `filter`, `map` and `join` |
+| [a7](console-exercices/a7) | Objects, lists of objects, `for...of`, `find` |
+| [a8](console-exercices/a8) | `sort`, `forEach`, `reduce`, `every` |
+
+---
+
+## Practice
+
+### Console
+
+Practice using a list of "lanterns" (title, votes, theme, privacy) as the dataset.
+
+| Practice | Topics |
+|----------|--------|
+| [01](practice/console/01) | Variables and conditionals |
+| [02](practice/console/02) | `for` and `for...of` loops |
+| [03](practice/console/03) | Functions |
+| [04](practice/console/04) | Objects and arrays of objects |
+| [05](practice/console/05) | `forEach`, `map`, `filter`, `find` |
+| [06](practice/console/06) | Helper functions over the lanterns list |
+
+### DOM
+
+| Practice | Topics |
+|----------|--------|
+| [01](practice/DOM/01) | `querySelector`, `textContent`, `classList` |
+| [02](practice/DOM/02) | `addEventListener`, reading input `value` |
+| [03](practice/DOM/03) | Creating and removing elements with `createElement`, `append`, `remove` |
+| [04](practice/DOM/04) | `fetch` with `async`/`await` from a public API ([JSONPlaceholder](https://jsonplaceholder.typicode.com)) |
+
+---
+
 ## How to run
 
-Each lesson is a standalone page. Open the lesson's `index.html` in the browser, or use the VS Code **Live Server** extension (configured on port `5502`).
+Every folder is a standalone page. Open its `index.html` in the browser, or use the VS Code **Live Server** extension.
 
-- **lesson-01** prints everything to the console (F12 → Console).
+- **lesson-01**, **console-exercices** and **practice/console** print everything to the console (F12 → Console).
 - **lesson-03** needs the [CVVJ](https://github.com/felipebsa/CVVJ) API running at `http://localhost:8000`.
+- **practice/DOM/04** needs an internet connection to reach JSONPlaceholder.
 
 ---
 
