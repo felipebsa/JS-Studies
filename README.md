@@ -1,14 +1,12 @@
 # JS Studies
 
-A personal repository to document my JavaScript learning journey, focused on DOM manipulation, animations and frontend integration with REST APIs.
+[Português](README.pt-BR.md)
 
----
+A personal repository to document my JavaScript learning journey, focused on DOM manipulation, animations and frontend integration with REST APIs.
 
 ## Goal
 
 Learn enough JavaScript to manipulate the DOM, handle events, animate elements and make fetch requests to a backend API.
-
----
 
 ## Structure
 
@@ -20,8 +18,6 @@ JS-Studies/
     ├── console/             # 01–06: logic practice using a "lanterns" dataset
     └── DOM/                 # 01–04: DOM, events and fetch
 ```
-
----
 
 ## Lessons
 
@@ -36,8 +32,6 @@ JS-Studies/
 
 Lanterns rise from the bottom of the screen at random speeds. The screen is split into lanes so they never overlap, and each lantern is removed when its animation ends, freeing its lane for a new one.
 
----
-
 ## Console exercises
 
 | Exercise | Topics |
@@ -50,8 +44,6 @@ Lanterns rise from the bottom of the screen at random speeds. The screen is spli
 | [a6](console-exercices/a6) | Arrays with `filter`, `map` and `join` |
 | [a7](console-exercices/a7) | Objects, lists of objects, `for...of`, `find` |
 | [a8](console-exercices/a8) | `sort`, `forEach`, `reduce`, `every` |
-
----
 
 ## Practice
 
@@ -77,8 +69,6 @@ Practice using a list of "lanterns" (title, votes, theme, privacy) as the datase
 | [03](practice/DOM/03) | Creating and removing elements with `createElement`, `append`, `remove` |
 | [04](practice/DOM/04) | `fetch` with `async`/`await` from a public API ([JSONPlaceholder](https://jsonplaceholder.typicode.com)) |
 
----
-
 ## How to run
 
 Every folder is a standalone page. Open its `index.html` in the browser, or use the VS Code **Live Server** extension.
@@ -87,15 +77,11 @@ Every folder is a standalone page. Open its `index.html` in the browser, or use 
 - **lesson-03** needs the [CVVJ](https://github.com/felipebsa/CVVJ) API running at `http://localhost:8000`.
 - **practice/DOM/04** needs an internet connection to reach JSONPlaceholder.
 
----
-
 ## Related Projects
 
 | Project | Description |
 |---------|-------------|
 | [CVVJ](https://github.com/felipebsa/CVVJ) | REST API used in lesson-03 as the fetch target, built with FastAPI + SQLAlchemy |
-
----
 
 ## Stack
 
